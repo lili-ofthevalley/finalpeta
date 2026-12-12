@@ -22,5 +22,6 @@ I am a positive person. I love hanging out with my family and friends, but I do 
 🚀 Exploring new technologies and building cool projects.
 
 ## 🌟 My Projects
-📂 Midterm Lab Task 1 - [Resume writing Using HTML](LabTask1/test.md)   
-📂 Midterm Lab Task 2 - [Using Tables and Lists in HTML]()
+📂 Midterm Lab Task 1 -  
+📂 Midterm Lab Task 2 - 
+📂 Midterm Lab Task 3 -
