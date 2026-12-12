@@ -22,6 +22,6 @@ I am a positive person. I love hanging out with my family and friends, but I do 
 🚀 Exploring new technologies and building cool projects.
 
 ## 🌟 My Projects
-📂 Midterm Lab Task 1 - [TWO DIMENSIONAL](./TwoDim.java)
-📂 Midterm Lab Task 2 - [THREE DIMENSIONAL](./ThreeDim.java)
-📂 Midterm Lab Task 3 - [JAVA METHODS](./JavaMethods.java)
+| 📂 Midterm Lab Task 1 | [TWO DIMENSIONAL](./TwoDim.java)
+| 📂 Midterm Lab Task 2 | [THREE DIMENSIONAL](./ThreeDim.java)
+| 📂 Midterm Lab Task 3 | [JAVA METHODS](./JavaMethods.java)
