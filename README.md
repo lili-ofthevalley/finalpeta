@@ -322,7 +322,7 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="container">
-            <div class="tag">✦ INTERMEDIATE PROGRAMMING PORTFOLIO</div>
+            <div class="tag">✦ LEE ANDREI B. MALLARI</div>
 
             <h1>Hello, everyone!<br>
                 I'm an aspiring <span>IT Professional.</span>
