@@ -527,6 +527,32 @@
                     </div>
                     <a href="task1.pdf.pdf" class="project-link">View Source Code ↗</a>
                 </div>
+
+                <div class="card project-card">
+                    <div class="project-number">Midterm Task 2</div>
+                    <h3>Three Dimensional Arrays</h3>
+                    <p>
+                        Three Dimensional Array Documentation.
+                    </p>
+                    <div>
+                        <span class="tech">Java</span>
+                        <span class="tech">Arrays</span>
+                    </div>
+                    <a href="task2.pdf.pdf" class="project-link">View Source Code ↗</a>
+                </div>
+
+                <div class="card project-card">
+                    <div class="project-number">Midterm Task 3</div>
+                    <h3>Methods</h3>
+                    <p>
+                        Methods Documentation.
+                    </p>
+                    <div>
+                        <span class="tech">Java</span>
+                        <span class="tech">Arrays</span>
+                    </div>
+                    <a href="task3.pdf.pdf" class="project-link">View Source Code ↗</a>
+                </div>
                   
 
             </div>
