@@ -516,6 +516,61 @@
                     <a href="./JavaMethods.java" class="project-link">View Source Code ↗</a>
                 </div>
 
+                <div class="card project-card">
+                    <div class="project-number">Midterm Task 1</div>
+                    <h3>Two Dimensional Arrays</h3>
+                    <p>
+                        Two Dimensional Array Documentation.
+
+                    </p>
+                    <div>
+                        <span class="tech">Java</span>
+                        <span class="tech">Arrays</span>
+                    </div>
+                    <a href="task1.pdf.pdf" class="project-link">View Source Code ↗</a>
+                </div>
+
+                <div class="card project-card">
+                    <div class="project-number">Midterm Task 2</div>
+                    <h3>Three Dimensional Arrays</h3>
+                    <p>
+                        Three Dimensional Array Documentation.
+                        
+                    </p>
+                    <div>
+                        <span class="tech">Java</span>
+                        <span class="tech">3D Arrays</span>
+                    </div>
+                    <a href="task2.pdf.pdf" class="project-link">View Source Code ↗</a>
+                </div>
+
+                <div class="card project-card">
+                    <div class="project-number">Midterm Task 3</div>
+                    <h3>Java Methods</h3>
+                    <p>
+                        Methods Documentation.
+                        
+                    </p>
+                    <div>
+                        <span class="tech">Java</span>
+                        <span class="tech">Methods</span>
+                    </div>
+                    <a href="task3.pdf.pdf" class="project-link">View Source Code ↗</a>
+                </div><div class="card project-card">
+                    <div class="project-number">LAB TASK 01</div>
+                    <h3>Two Dimensional Arrays</h3>
+                    <p>
+                        A laboratory exercise focused on understanding
+                        and implementing two-dimensional arrays in Java.
+                    </p>
+                    <div>
+                        <span class="tech">Java</span>
+                        <span class="tech">Arrays</span>
+                    </div>
+           
+                        
+                </div>
+
             </div>
         </section>
 
