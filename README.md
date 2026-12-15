@@ -519,14 +519,13 @@
                     <div class="project-number">Midterm Task 1</div>
                     <h3>Two Dimensional Arrays</h3>
                     <p>
-                        A laboratory exercise focused on understanding
-                        and implementing two-dimensional arrays in Java.
+                        Two Dimensional Array Documentation.
                     </p>
                     <div>
                         <span class="tech">Java</span>
                         <span class="tech">Arrays</span>
                     </div>
-                    <a href="./TwoDim.java" class="project-link">View Source Code ↗</a>
+                    <a href="task1.pdf.pdf" class="project-link">View Source Code ↗</a>
                 </div>
                   
 
