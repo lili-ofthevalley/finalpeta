@@ -518,15 +518,8 @@
                 <div class="card project-card">
                     <div class="project-number">Midterm Task 1</div>
                     <h3>Two Dimensional Arrays</h3>
-                    <p>
-                        Two Dimensional Array Documentation.
-                    </p>
-                    <div>
-                        <span class="tech">Java</span>
-                        <span class="tech">Arrays</span>
-                    </div>
                     <a href="task1.pdf.pdf" class="project-link">View Source Code ↗</a>
-                </div>
+                   </div>
 
                 <div class="card project-card">
                     <div class="project-number">Midterm Task 2</div>
